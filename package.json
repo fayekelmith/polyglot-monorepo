@@ -1,0 +1,12 @@
+{
+  "name": "polyglot-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "api:dev": "cd apps/api && go run main.go",
+    "worker:dev": "cd services/worker && go run main.go"
+  }
+}

@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+  web:
+    image: node:18-alpine
+    working_dir: /app/apps/web
+    command: npm run dev
+    volumes:
+      - ./apps/web:/app/apps/web
+    ports:
+      - "5173:5173"
